@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" href="homestyle.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Home page of Your Website" />
+  <title>Web Learning Gather</title>
+
+</head>
+<body>
+  <header>
+    <h1>Web Learning Gather</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="home.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Welcome to Web Learning Gather</h2>
+      <p>We provide structured courses with rich learning materials</p>
+      <p><a href="services.html">Explore our services →</a></p>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Courses</h3>
+          <p>Wide range of Courses</p>
+        </article>
+        <article class="card">
+          <h3>Tracker</h3>
+          <p>Progress Tracker</p>
+        </article>
+        <article class="card">
+          <h3>Certificates</h3>
+          <p>Official certificates</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Website. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Auto-update footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

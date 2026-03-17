@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Aboutstyle.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="About page of Your Website" />
+  <title>Web Learning Gather — About</title>
+
+</head>
+<body>
+  <header>
+    <h1>Web Learning Gather</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <header>
+      <h2>About Us</h2>
+      <p>We provide structured courses with rich learning materials.</p>
+    </header>
+
+    <section>
+      <h3>Who We Are</h3>
+      <p>Our Website provides easy access to learning new skills and unlock your full potential.</p>
+    </section>
+
+    <section>
+      <h3>Our Mission</h3>
+      <p>We thrive to help people enhance their skills.</p>
+    </section>
+
+    <section>
+      <h3>Timeline</h3>
+      <ul>
+        <li><strong>2024:</strong> Project started</li>
+        <li><strong>2025:</strong> Reached key milestone</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Website. All rights reserved.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

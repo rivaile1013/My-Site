@@ -1,0 +1,9 @@
+    body { font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; line-height: 1.6; margin: 0; }
+    header, footer { background:#7860ff; color:#fff; padding: 16px; text-align: center;}
+    nav ul { display:block; gap:16px; list-style:none; padding:0; margin:auto; }
+    nav a { color:#fff; text-decoration:none; }
+    nav a[aria-current="page"] { text-decoration: underline; font-weight: 700; }
+    main { padding: 24px; }
+    .grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { border:1px solid #eee; border-radius:8px; padding:16px; background:#fff; }
+    .card a { display:inline-block; margin-top:8px; }
